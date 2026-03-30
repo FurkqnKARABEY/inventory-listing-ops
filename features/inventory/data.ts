@@ -1,0 +1,43 @@
+import type { Product } from "./types/product";
+
+export const mockProducts: Product[] = [
+  {
+    id: "1",
+    barcode: "499997062403",
+    itemNumber: "1489321",
+    brand: "Puma",
+    color: "Black",
+    size: "M",
+    type: "Jacket",
+    quantity: 12,
+    boxCode: "A101",
+    batchCode: "BATCH-01",
+    status: "active",
+  },
+  {
+    id: "2",
+    barcode: "499997062404",
+    itemNumber: "1489322",
+    brand: "Nike",
+    color: "Gray",
+    size: "L",
+    type: "Hoodie",
+    quantity: 7,
+    boxCode: "A102",
+    batchCode: "BATCH-01",
+    status: "active",
+  },
+  {
+    id: "3",
+    barcode: "499997062405",
+    itemNumber: "1489323",
+    brand: "Adidas",
+    color: "Blue",
+    size: "XL",
+    type: "Pant",
+    quantity: 0,
+    boxCode: "B201",
+    batchCode: "BATCH-02",
+    status: "passive",
+  },
+];
